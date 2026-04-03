@@ -30,7 +30,7 @@ from scratch. Built as part of my Python learning journey.
 - File handling
 
 ## How to Run
-python student.py
+python.py
 
 ## Project Structure
 student.py     — main application
